@@ -6,6 +6,7 @@ SQL sempre será meu favorito.
 
 ## Projetos
 
+- **[Pipeline B3](https://github.com/PedroCapel/pipeline-b3):** pipeline de dados da bolsa com Python, dbt e DuckDB, em camadas bronze, silver e gold. Os testes de qualidade pegaram um erro real da fonte, que mostrava um fundo com 558% de retorno em vez de -10%.
 - **[Job Application Assistant](https://github.com/PedroCapel/job-application-assistant):** skill para o Claude e extensão de Chrome que preenchem candidaturas a partir de um perfil reutilizável. Nunca enviam sozinhas.
 - **[Clovis](https://github.com/PedroCapel/clovis-vitrine):** assistente de voz e painel pessoal para Windows, com reconhecimento de voz no próprio computador. Vitrine com demonstração e trechos de código.
 - **[Portfólio cyberpunk](https://github.com/PedroCapel/portfolio-cyberpunk):** site em três idiomas, feito em HTML, CSS e JavaScript puros.
